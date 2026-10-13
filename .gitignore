@@ -1,0 +1,3 @@
+# Keep local Python environments out of version control.
+/MCAF/
+/.MCAF/
