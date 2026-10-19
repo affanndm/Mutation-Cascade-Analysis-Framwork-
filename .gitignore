@@ -1,3 +1,11 @@
 # Keep local Python environments out of version control.
 /MCAF/
 /.MCAF/
+
+# Local Python build and inspection artifacts.
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+/.pytest_cache/

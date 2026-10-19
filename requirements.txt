@@ -1,0 +1,2 @@
+# Install the local package. Add scientific dependencies with implementations.
+-e .
