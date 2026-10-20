@@ -1,4 +1,4 @@
-# MCAF-Trust
+# Mutation Cascade Analysis Framework (MCAF) 
 
 Reliability-aware network propagation project scaffold. The existing repository
 is the `mcaf-trust/` root shown in the project guide; no nested checkout is needed.
