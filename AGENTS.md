@@ -18,6 +18,11 @@
 - The D: migration passed integrity/environment checks, but automatic approval
   review blocked deletion of the original C: checkout. C: remains pending manual
   cleanup. Use D: for further work; do not claim source deletion was completed.
+- The user requires the actual current datasets and tables to be checkpointed on
+  GitHub, not merely a checksum inventory. Raw ZIP/H5AD files use Git LFS; the
+  recovered text tables use ordinary Git with exact-byte preservation. Do not
+  silently exclude research inputs. Verify a fresh remote clone restores all
+  seven input contents and matches every inventory hash before claiming backup.
 
 ## Scope and authorization
 

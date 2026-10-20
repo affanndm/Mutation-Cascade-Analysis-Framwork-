@@ -1,0 +1,7 @@
+# Large downloaded binaries are stored on GitHub through Git LFS.
+data/raw/**/*.zip filter=lfs diff=lfs merge=lfs -text
+data/raw/**/*.h5ad filter=lfs diff=lfs merge=lfs -text
+
+# Preserve the exact bytes of the recovered input tables, including line endings.
+data/raw/identifier_sources/*.tsv -text
+data/raw/reactome/*.txt -text

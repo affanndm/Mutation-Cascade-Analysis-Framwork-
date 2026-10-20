@@ -97,12 +97,17 @@ Recreate virtual environments after relocation instead of reusing activation
 scripts or launchers containing the previous absolute path. Install this package
 with `.\MCAF\Scripts\python.exe -m pip install -e .`.
 
-Downloaded inputs remain local and are excluded from ordinary Git commits.
-`data/raw/local_file_inventory.tsv` records their relative paths, byte sizes,
-SHA-256 hashes, and empty-placeholder status. It is a byte-integrity inventory,
-not a completed scientific source manifest or validation of dataset suitability.
-A fresh clone does not include these downloaded files; restore them from a
-verified local backup or their original sources and check the inventory hashes.
+The current downloaded binary inputs are checkpointed on GitHub through Git LFS;
+the four recovered input tables are tracked directly in Git with line-ending
+conversion disabled. Their contents are included, not just their inventory.
+`data/raw/local_file_inventory.tsv` records relative paths, byte sizes, SHA-256
+hashes, and completeness/recovery status. It is a byte-integrity inventory, not
+a completed scientific source manifest or validation of dataset suitability.
+
+Install Git LFS before cloning. Run `git lfs install` and `git lfs pull` if the
+binary paths contain small LFS pointer files instead of the actual datasets.
+Verify all seven current inputs against the inventory after a fresh clone.
+Do not treat a pushed pointer alone as proof that its file contents were uploaded.
 
 Four input tables were recovered verbatim from unsaved VS Code buffers during
 relocation. The recovered HGNC table and Ensembl-to-Reactome mapping end with
