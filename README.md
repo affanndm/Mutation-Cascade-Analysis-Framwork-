@@ -88,8 +88,8 @@ commands yet.
 
 ## Local storage and relocation
 
-The working checkout is being relocated to `D:\Projects\MCAF-Trust` to leave
-space for the larger Perturb-seq downloads. Open that folder in VS Code and
+The working checkout is at `D:\Projects\MCAF-Trust`, leaving space on C: for
+the operating system and tools. Open that folder in VS Code and
 GitHub Desktop. The GitHub remote and repository history remain the same.
 
 The workspace selects `MCAF\Scripts\python.exe` relative to its own folder.
@@ -103,6 +103,13 @@ SHA-256 hashes, and empty-placeholder status. It is a byte-integrity inventory,
 not a completed scientific source manifest or validation of dataset suitability.
 A fresh clone does not include these downloaded files; restore them from a
 verified local backup or their original sources and check the inventory hashes.
+
+Four input tables were recovered verbatim from unsaved VS Code buffers during
+relocation. The recovered HGNC table and Ensembl-to-Reactome mapping end with
+incomplete rows and must not be treated as complete downloads. The inventory
+labels these cases explicitly; the buffers and original empty on-disk files are
+both retained in the recovery backup. This recovery is not a scientific data
+refresh or a passed feasibility gate.
 
 Before the move, an exact original snapshot and verification records were saved
 under `D:\MigrationBackups\MCAF-Trust\2026-10-19-200015`. Keep this recovery copy

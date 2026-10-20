@@ -10,6 +10,11 @@
   absolute path. Preserve the former environment bytes in the migration backup.
 - Recovery records are under `D:/MigrationBackups/MCAF-Trust/2026-10-19-200015`.
   See the README and `data/raw/local_file_inventory.tsv` for local-data handling.
+- During relocation, four nonempty raw-input buffers were recovered from VS Code;
+  the earlier zero-byte observation described their on-disk state correctly.
+  The HGNC and Ensembl-to-Reactome buffers end in incomplete rows. Preserve them
+  verbatim, but require complete source releases before scientific use. The new
+  inventory distinguishes recovery from validated acquisition.
 
 ## Scope and authorization
 
