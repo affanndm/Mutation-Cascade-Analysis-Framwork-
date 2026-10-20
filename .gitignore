@@ -9,3 +9,11 @@ __pycache__/
 /build/
 /dist/
 /.pytest_cache/
+
+# Downloaded research inputs stay local; their exact hashes are checkpointed in
+# data/raw/local_file_inventory.tsv and the relocation backup contains the bytes.
+/data/raw/biogrid/*
+/data/raw/identifier_sources/*
+/data/raw/perturbseq/*
+/data/raw/reactome/*
+!/data/raw/**/.gitkeep

@@ -85,3 +85,29 @@ Install the scaffold package with `python -m pip install -e .`. The
 Python 3.12 Conda alternative. Scientific and test dependencies remain to be
 specified with the implementations. The CLI files are reserved and expose no
 commands yet.
+
+## Local storage and relocation
+
+The working checkout is being relocated to `D:\Projects\MCAF-Trust` to leave
+space for the larger Perturb-seq downloads. Open that folder in VS Code and
+GitHub Desktop. The GitHub remote and repository history remain the same.
+
+The workspace selects `MCAF\Scripts\python.exe` relative to its own folder.
+Recreate virtual environments after relocation instead of reusing activation
+scripts or launchers containing the previous absolute path. Install this package
+with `.\MCAF\Scripts\python.exe -m pip install -e .`.
+
+Downloaded inputs remain local and are excluded from ordinary Git commits.
+`data/raw/local_file_inventory.tsv` records their relative paths, byte sizes,
+SHA-256 hashes, and empty-placeholder status. It is a byte-integrity inventory,
+not a completed scientific source manifest or validation of dataset suitability.
+A fresh clone does not include these downloaded files; restore them from a
+verified local backup or their original sources and check the inventory hashes.
+
+Before the move, an exact original snapshot and verification records were saved
+under `D:\MigrationBackups\MCAF-Trust\2026-10-19-200015`. Keep this recovery copy
+until the relocated checkout and app integration have been independently checked.
+The source checkout is removed only after copy, environment, and integrity checks.
+This same-drive recovery copy protects the relocation; it is not protection from
+a failure of the D: drive. Keep research-data backups on an independent device or
+approved backup service as the project grows.
