@@ -115,6 +115,9 @@ Before the move, an exact original snapshot and verification records were saved
 under `D:\MigrationBackups\MCAF-Trust\2026-10-19-200015`. Keep this recovery copy
 until the relocated checkout and app integration have been independently checked.
 The source checkout is removed only after copy, environment, and integrity checks.
+Those checks passed during relocation, but automatic approval review blocked the
+final C: deletion. The original therefore remains pending manual cleanup; use
+`D:\Projects\MCAF-Trust` as the working copy and for future editor/agent sessions.
 This same-drive recovery copy protects the relocation; it is not protection from
 a failure of the D: drive. Keep research-data backups on an independent device or
 approved backup service as the project grows.

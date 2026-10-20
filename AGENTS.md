@@ -15,6 +15,9 @@
   The HGNC and Ensembl-to-Reactome buffers end in incomplete rows. Preserve them
   verbatim, but require complete source releases before scientific use. The new
   inventory distinguishes recovery from validated acquisition.
+- The D: migration passed integrity/environment checks, but automatic approval
+  review blocked deletion of the original C: checkout. C: remains pending manual
+  cleanup. Use D: for further work; do not claim source deletion was completed.
 
 ## Scope and authorization
 
