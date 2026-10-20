@@ -88,9 +88,13 @@ commands yet.
 
 ## Local storage and relocation
 
-The working checkout is at `D:\Projects\MCAF-Trust`, leaving space on C: for
-the operating system and tools. Open that folder in VS Code and
-GitHub Desktop. The GitHub remote and repository history remain the same.
+The active working checkout is `D:\MutationCascadeAnalysisFramework`. Open this
+same folder in VS Code and GitHub Desktop so both applications see the same
+saved files. It tracks `main` on
+`https://github.com/affanndm/Mutation-Cascade-Analysis-Framwork-.git`.
+`D:\Projects\MCAF-Trust` is the earlier relocated copy; its unpublished data
+checkpoint was incorporated without rewriting history. Avoid editing both copies
+independently. Git observes saved files, not unsaved editor buffers.
 
 The workspace selects `MCAF\Scripts\python.exe` relative to its own folder.
 Recreate virtual environments after relocation instead of reusing activation
@@ -109,6 +113,13 @@ binary paths contain small LFS pointer files instead of the actual datasets.
 Verify all seven current inputs against the inventory after a fresh clone.
 Do not treat a pushed pointer alone as proof that its file contents were uploaded.
 
+The additional `K562_essential_raw_singlecell_01.h5ad` download is 10,661,879,995
+bytes and remains local: it exceeds GitHub's maximum Git LFS per-file size.
+Its inventory row records its checksum and explicit local-only status. A clone
+does **not** restore this eighth input. It needs separate data storage or a
+documented acquisition workflow; no new download, scientific validation, or
+response analysis was performed during the Git connection repair.
+
 Four input tables were recovered verbatim from unsaved VS Code buffers during
 relocation. The recovered HGNC table and Ensembl-to-Reactome mapping end with
 incomplete rows and must not be treated as complete downloads. The inventory
@@ -116,13 +127,20 @@ labels these cases explicitly; the buffers and original empty on-disk files are
 both retained in the recovery backup. This recovery is not a scientific data
 refresh or a passed feasibility gate.
 
+During the 2026-10-19 connection repair, the four buffers in the active checkout
+were checkpointed verbatim. Its HGNC buffer differs from the earlier relocated
+buffer (4,035,332 versus 6,618,701 bytes); the earlier version remains in commit
+`0d95fdb`. The current buffer is still incomplete, not an updated validated source
+release. Recovery copies and the before/after inventory are under
+`D:\MigrationBackups\MCAF-Trust\github-reconnect-2026-10-19`.
+
 Before the move, an exact original snapshot and verification records were saved
 under `D:\MigrationBackups\MCAF-Trust\2026-10-19-200015`. Keep this recovery copy
 until the relocated checkout and app integration have been independently checked.
 The source checkout is removed only after copy, environment, and integrity checks.
 Those checks passed during relocation, but automatic approval review blocked the
 final C: deletion. The original therefore remains pending manual cleanup; use
-`D:\Projects\MCAF-Trust` as the working copy and for future editor/agent sessions.
+`D:\MutationCascadeAnalysisFramework` for future editor/agent sessions.
 This same-drive recovery copy protects the relocation; it is not protection from
 a failure of the D: drive. Keep research-data backups on an independent device or
 approved backup service as the project grows.

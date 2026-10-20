@@ -2,6 +2,17 @@
 
 ## Local checkout after storage relocation
 
+- The 2026-10-19 Git connection repair makes
+  `D:/MutationCascadeAnalysisFramework` the active editor/Desktop checkout.
+  Earlier `D:/Projects/MCAF-Trust` references below describe the relocation.
+  Its existing data commit was fast-forwarded into this checkout. Preserve both
+  histories and backups; do not independently edit the older copy.
+- The active HGNC editor buffer is 4,035,332 bytes and differs from the former
+  6,618,701-byte buffer preserved in commit `0d95fdb`. Neither is a validated
+  complete release. The additional 10,661,879,995-byte single-cell H5AD is local
+  only because it exceeds GitHub's Git LFS per-file limit; consult the inventory.
+  Do not describe a remote clone as a backup of that additional file.
+
 - The subsequent relocation request authorizes checkpoint commits, verified
   copying to `D:/Projects/MCAF-Trust`, environment/app integration repairs, and
   removal of the original checkout after verification. It does not authorize

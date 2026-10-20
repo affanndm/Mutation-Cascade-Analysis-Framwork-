@@ -9,3 +9,8 @@ __pycache__/
 /build/
 /dist/
 /.pytest_cache/
+
+# This 10.7 GB local download exceeds GitHub's Git LFS per-file limit.
+# Its size and checksum are recorded in data/raw/local_file_inventory.tsv.
+# All other current research inputs remain tracked (large binaries use LFS).
+/data/raw/perturbseq/K562_essential_raw_singlecell_01.h5ad
