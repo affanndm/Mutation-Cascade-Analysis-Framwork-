@@ -3,10 +3,17 @@
 Reliability-aware network propagation project scaffold. The existing repository
 is the `mcaf-trust/` root shown in the project guide; no nested checkout is needed.
 
-**Status: structure only.** Scientific modules and tests contain purpose
-docstrings, not implementations. Configuration values, data, benchmarks, trained
-policies, and scientific results have not been supplied or generated. No gates
-have passed, no operating point has been chosen, and the final test is not locked.
+**Status: scientific scaffold with an input-audit foundation.** The help/version
+CLI and installation smoke tests are implemented. Scientific methods and tests
+remain placeholders. Raw inputs and acquisition evidence are present; no
+benchmark, trained policy, or scientific result has been produced. No scientific
+gate has passed, no operating point has been chosen, and the final test is not locked.
+
+The [2026-10-20 source audit](reports/input_audit_2026-10-20/README.md) records
+verified file identities, newly acquired complete releases, and unresolved gaps.
+The [coding refresher](reports/input_audit_2026-10-20/START_HERE.md) explains the
+next inspection and screen audit. These are AI-assisted technical/learning
+materials, not student-authored competition writing.
 
 ## Complete data flow
 
@@ -80,11 +87,21 @@ py -3.12 -m venv MCAF
 .\MCAF\Scripts\Activate.ps1
 ```
 
-Install the scaffold package with `python -m pip install -e .`. The
-`requirements.txt` file points to this package; `environment.yml` provides a
-Python 3.12 Conda alternative. Scientific and test dependencies remain to be
-specified with the implementations. The CLI files are reserved and expose no
-commands yet.
+Install the input-audit environment and the editable package:
+
+```powershell
+.\MCAF\Scripts\python.exe -m pip install -r requirements.txt
+.\MCAF\Scripts\python.exe -m src --help
+.\MCAF\Scripts\python.exe -m pytest -q
+```
+
+`requirements-audit-py312.txt` records the resolved Windows/Python 3.12 package
+versions; it is an environment snapshot, not a scientific protocol or a portable
+solver lock. `pyproject.toml` separates inspection dependencies, test tools, and
+the notebook kernel. `environment.yml` provides a Python 3.12 Conda alternative.
+The CLI exposes help/version only. Passing smoke tests verify installation, not
+scientific behavior. A differential-expression model and scientific parameters
+have not been selected. The notebook kernel must also select this interpreter.
 
 ## Local storage and relocation
 
@@ -99,19 +116,27 @@ independently. Git observes saved files, not unsaved editor buffers.
 The workspace selects `MCAF\Scripts\python.exe` relative to its own folder.
 Recreate virtual environments after relocation instead of reusing activation
 scripts or launchers containing the previous absolute path. Install this package
-with `.\MCAF\Scripts\python.exe -m pip install -e .`.
+with `.\MCAF\Scripts\python.exe -m pip install -r requirements.txt`.
 
-The current downloaded binary inputs are checkpointed on GitHub through Git LFS;
-the four recovered input tables are tracked directly in Git with line-ending
-conversion disabled. Their contents are included, not just their inventory.
+The 2026-10-19 GitHub checkpoint included three binary inputs through Git LFS
+and four recovered input tables with line-ending conversion disabled. Their
+contents were included, not just their inventory.
 `data/raw/local_file_inventory.tsv` records relative paths, byte sizes, SHA-256
 hashes, and completeness/recovery status. It is a byte-integrity inventory, not
 a completed scientific source manifest or validation of dataset suitability.
 
 Install Git LFS before cloning. Run `git lfs install` and `git lfs pull` if the
 binary paths contain small LFS pointer files instead of the actual datasets.
-Verify all seven current inputs against the inventory after a fresh clone.
+Verify the seven earlier checkpointed inputs against their dated inventory after
+a fresh clone, and separately verify restoration of any later additions.
 Do not treat a pushed pointer alone as proof that its file contents were uploaded.
+
+The 2026-10-20 audit adds eight verified raw files at `data/raw/**/releases/`
+paths, preserving all originals. The inventory now describes 16 physical input
+files, including the local-only single-cell file. Acquisition receipts record
+exact URLs, checksums, versions, and actual retrieval timestamps. The formal
+source manifest remains for the student to complete. This audit does not claim
+remote restoration of the new files; publication must be verified separately.
 
 The additional `K562_essential_raw_singlecell_01.h5ad` download is 10,661,879,995
 bytes and remains local: it exceeds GitHub's maximum Git LFS per-file size.

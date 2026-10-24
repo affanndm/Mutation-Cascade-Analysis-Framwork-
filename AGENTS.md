@@ -2,6 +2,20 @@
 
 ## Local checkout after storage relocation
 
+- The 2026-10-20 input-source task authorizes acquisition/integrity auditing and
+  the small environment/help/smoke foundation, not propagation or benchmark
+  selection. The active checkout now has its own `MCAF/Scripts/python.exe`.
+  Scientific modules, thresholds, outcome construction, and gates remain pending.
+- Technical evidence and AI-assisted learning notes are in
+  `reports/input_audit_2026-10-20/`. Complete HGNC 2026-10-06 and Reactome v97
+  sources are in new `data/raw/**/releases/` paths; original recovered buffers are
+  preserved. The byte inventory includes 16 input files. The student will complete
+  the formal source manifest and data dictionary; neither is completed by the
+  technical audit. Preserve the dated acquisition receipts and original timestamps.
+- The essential single-cell file now matches Figshare v1 file 35773219's full
+  MD5, and the bulk file and BioGRID ZIPs also match upstream checksums. This is
+  source-integrity evidence, not count-scale/schema verification or a passed gate.
+
 - The 2026-10-19 Git connection repair makes
   `D:/MutationCascadeAnalysisFramework` the active editor/Desktop checkout.
   Earlier `D:/Projects/MCAF-Trust` references below describe the relocation.

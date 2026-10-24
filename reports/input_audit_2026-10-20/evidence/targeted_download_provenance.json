@@ -1,0 +1,105 @@
+[
+  {
+    "profile": "Default",
+    "target_filename": "K562_essential_raw_singlecell_01.h5ad",
+    "start_utc": "2026-10-19T05:36:06.175352+00:00",
+    "end_utc": null,
+    "received_bytes": 0,
+    "total_bytes": 10661879995,
+    "download_state_code": 2,
+    "source_urls_without_query": [
+      "https://ndownloader.figshare.com/files/35773219",
+      "https://s3-eu-west-1.amazonaws.com/pstorage-plus-7003492043/35773219/K562_essential_raw_singlecell_01.h5ad"
+    ]
+  },
+  {
+    "profile": "Default",
+    "target_filename": "K562_essential_raw_singlecell_01.h5ad",
+    "start_utc": "2026-10-19T05:36:48.789998+00:00",
+    "end_utc": null,
+    "received_bytes": 0,
+    "total_bytes": 10661879995,
+    "download_state_code": 4,
+    "source_urls_without_query": [
+      "https://ndownloader.figshare.com/files/35773219",
+      "https://s3-eu-west-1.amazonaws.com/pstorage-plus-7003492043/35773219/K562_essential_raw_singlecell_01.h5ad"
+    ]
+  },
+  {
+    "profile": "Default",
+    "target_filename": "K562_essential_raw_bulk_01.h5ad",
+    "start_utc": "2026-10-19T05:38:43.412106+00:00",
+    "end_utc": "2026-10-19T05:39:51.288609+00:00",
+    "received_bytes": 79766954,
+    "total_bytes": 79766954,
+    "download_state_code": 1,
+    "source_urls_without_query": [
+      "https://ndownloader.figshare.com/files/35773070",
+      "https://s3-eu-west-1.amazonaws.com/pstorage-plus-7003492043/35773070/K562_essential_raw_bulk_01.h5ad"
+    ]
+  },
+  {
+    "profile": "Default",
+    "target_filename": "BIOGRID-MV-Physical-5.0.262.tab3.zip",
+    "start_utc": "2026-10-19T05:39:07.797517+00:00",
+    "end_utc": "2026-10-19T05:40:27.491434+00:00",
+    "received_bytes": 35126043,
+    "total_bytes": 35126043,
+    "download_state_code": 1,
+    "source_urls_without_query": [
+      "https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-5.0.262/BIOGRID-MV-Physical-5.0.262.tab3.zip"
+    ]
+  },
+  {
+    "profile": "Default",
+    "target_filename": "BIOGRID-IDENTIFIERS-5.0.262.tab.zip",
+    "start_utc": "2026-10-19T05:39:32.516272+00:00",
+    "end_utc": "2026-10-19T05:43:31.921269+00:00",
+    "received_bytes": 271643186,
+    "total_bytes": 271643186,
+    "download_state_code": 1,
+    "source_urls_without_query": [
+      "https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-5.0.262/BIOGRID-IDENTIFIERS-5.0.262.tab.zip"
+    ]
+  },
+  {
+    "profile": "Default",
+    "target_filename": "K562_essential_raw_singlecell_01.h5ad",
+    "start_utc": "2026-10-19T05:45:15.508776+00:00",
+    "end_utc": null,
+    "received_bytes": 0,
+    "total_bytes": 10661879995,
+    "download_state_code": 4,
+    "source_urls_without_query": [
+      "https://plus.figshare.com/ndownloader/files/35773219",
+      "https://s3-eu-west-1.amazonaws.com/pstorage-plus-7003492043/35773219/K562_essential_raw_singlecell_01.h5ad"
+    ]
+  },
+  {
+    "profile": "Default",
+    "target_filename": "K562_essential_raw_singlecell_01.h5ad",
+    "start_utc": "2026-10-19T16:06:57.135569+00:00",
+    "end_utc": null,
+    "received_bytes": 0,
+    "total_bytes": 10661879995,
+    "download_state_code": 4,
+    "source_urls_without_query": [
+      "https://plus.figshare.com/ndownloader/files/35773219",
+      "https://plus.figshare.com/ndownloader/files/35773219",
+      "https://s3-eu-west-1.amazonaws.com/pstorage-plus-7003492043/35773219/K562_essential_raw_singlecell_01.h5ad"
+    ]
+  },
+  {
+    "profile": "Default",
+    "target_filename": "K562_essential_raw_singlecell_01.h5ad",
+    "start_utc": "2026-10-19T23:20:02.113245+00:00",
+    "end_utc": null,
+    "received_bytes": 0,
+    "total_bytes": 10661879995,
+    "download_state_code": 4,
+    "source_urls_without_query": [
+      "https://ndownloader.figshare.com/files/35773219",
+      "https://s3-eu-west-1.amazonaws.com/pstorage-plus-7003492043/35773219/K562_essential_raw_singlecell_01.h5ad"
+    ]
+  }
+]

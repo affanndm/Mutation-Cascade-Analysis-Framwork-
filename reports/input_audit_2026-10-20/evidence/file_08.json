@@ -1,0 +1,21 @@
+{
+  "relative_path": "data/raw/perturbseq/K562_essential_raw_singlecell_01.h5ad",
+  "bytes": 10661879995,
+  "sha256": "3e5a63a9e892b21029bb55fca4e12517a49aad7af6c14133ca63d12cf68c6cee",
+  "md5": "4f1122ce1c7f13299a68df6459a266d3",
+  "observed_mtime_utc": "2026-10-20T00:24:10+00:00",
+  "original_retrieved_date": null,
+  "hdf5_signature_matches": true,
+  "matches_previous_inventory": true,
+  "previous_content_status": "local_only_unverified_download_exceeds_github_lfs_per_file_limit",
+  "figshare": {
+    "article_id": 20029387,
+    "version": 1,
+    "file_id": 35773219,
+    "source_url": "https://ndownloader.figshare.com/files/35773219",
+    "expected_bytes": 10661879995,
+    "expected_md5": "4f1122ce1c7f13299a68df6459a266d3",
+    "size_matches": true,
+    "md5_matches": true
+  }
+}

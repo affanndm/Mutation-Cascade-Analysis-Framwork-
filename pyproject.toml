@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools==84.2.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,7 +8,23 @@ version = "0.0.0"
 description = "Scaffold for reliability-aware network propagation research"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+# Input inspection dependencies only. No DE model or propagation method is
+# selected by installing these packages; scientific choices remain unfrozen.
+dependencies = [
+    "anndata==0.13.4",
+    "h5py==3.16.0",
+    "numpy==2.5.4",
+    "pandas==3.0.6",
+    "scipy==1.18.1",
+    "PyYAML==6.0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1"]
+notebooks = ["ipykernel==7.4.0"]
+
+[project.scripts]
+mcaf-trust = "src.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]

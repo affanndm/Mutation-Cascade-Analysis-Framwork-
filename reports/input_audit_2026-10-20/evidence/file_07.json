@@ -1,0 +1,23 @@
+{
+  "relative_path": "data/raw/reactome/ReactomePathwaysRelation.txt",
+  "bytes": 657974,
+  "sha256": "590d6c70aec401a9050e3fbf81f867230a9af84c611eddec01eea85a2b84c58e",
+  "md5": "d6ce078c0ea79b67afd500bdcfaf23d2",
+  "observed_mtime_utc": "2026-10-20T02:15:58+00:00",
+  "original_retrieved_date": null,
+  "matches_previous_inventory": true,
+  "previous_content_status": "recovered_editor_buffer_unverified",
+  "text": {
+    "rows_including_possible_header": 23717,
+    "field_count_histogram": {
+      "2": 23717
+    },
+    "first_row": [
+      "R-BTA-109581",
+      "R-BTA-109606"
+    ],
+    "last_row_field_count": 2,
+    "last_row_excerpt": "R-XTR-9975924\tR-XTR-9945556",
+    "ends_in_newline": false
+  }
+}

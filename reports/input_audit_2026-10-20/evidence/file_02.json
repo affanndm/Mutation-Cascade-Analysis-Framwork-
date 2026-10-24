@@ -1,0 +1,20 @@
+{
+  "relative_path": "data/raw/biogrid/BIOGRID-MV-Physical-5.0.262.tab3.zip",
+  "bytes": 35126043,
+  "sha256": "7183980a5f492028c7da5815dc83a44ae9f53cb748463297c5f9dc5844484ef1",
+  "md5": "cebc78565058f169b4f15d6a924b556d",
+  "observed_mtime_utc": "2026-10-20T02:16:28+00:00",
+  "original_retrieved_date": null,
+  "matches_previous_inventory": true,
+  "previous_content_status": "download_present",
+  "zip": {
+    "bad_crc_member": null,
+    "members": [
+      {
+        "name": "BIOGRID-MV-Physical-5.0.262.tab3.txt",
+        "bytes": 263360529,
+        "crc32": 1082038560
+      }
+    ]
+  }
+}

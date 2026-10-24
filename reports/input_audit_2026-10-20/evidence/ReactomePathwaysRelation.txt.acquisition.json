@@ -1,0 +1,17 @@
+{
+  "local_path": "data/raw/reactome/releases/v97/ReactomePathwaysRelation.txt",
+  "source_url": "https://zenodo.org/api/records/21383214/files/reactome-download-directory.zip/content",
+  "archive_member": "97/ReactomePathwaysRelation.txt",
+  "retrieved_started_utc": "2026-10-20T04:19:50.613415+00:00",
+  "retrieved_finished_utc": "2026-10-20T04:19:52.600892+00:00",
+  "bytes": 634259,
+  "sha256": "fd49a624d80c14eb37ae57a02e141d574d5ede3f60022bb99edbd909448a3f1e",
+  "md5": "4cd76055c4ea7d18308d5993f160533d",
+  "compressed_bytes_retrieved": 123681,
+  "zip_crc32_expected": "ebc3d805",
+  "zip_crc32_observed": "ebc3d805",
+  "member_integrity_checks_passed": true,
+  "full_archive_md5_verified": false,
+  "version": "Reactome v97; Zenodo 21383214",
+  "licence_note": "Reactome data policy: CC0; Zenodo aggregate record: CC BY 4.0; retain both notices"
+}

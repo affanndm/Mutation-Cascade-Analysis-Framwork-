@@ -1,0 +1,24 @@
+{
+  "relative_path": "data/raw/reactome/ReactomePathways.txt",
+  "bytes": 1616064,
+  "sha256": "1bfa1e10de592e9bba58b2f8c4ef012137a69555a49a7d973e7282b0947f2c8a",
+  "md5": "9d23bc9b11cf078b9e119384ea66bf3b",
+  "observed_mtime_utc": "2026-10-20T02:15:58+00:00",
+  "original_retrieved_date": null,
+  "matches_previous_inventory": true,
+  "previous_content_status": "recovered_editor_buffer_unverified",
+  "text": {
+    "rows_including_possible_header": 23603,
+    "field_count_histogram": {
+      "3": 23603
+    },
+    "first_row": [
+      "R-BTA-73843",
+      "5-Phosphoribose 1-diphosphate biosynthesis",
+      "Bos taurus"
+    ],
+    "last_row_field_count": 3,
+    "last_row_excerpt": "R-XTR-199992\ttrans-Golgi Network Vesicle Budding\tXenopus tropicalis",
+    "ends_in_newline": false
+  }
+}

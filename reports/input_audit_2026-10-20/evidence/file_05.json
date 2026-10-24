@@ -1,0 +1,28 @@
+{
+  "relative_path": "data/raw/reactome/Ensembl2Reactome_All_Levels.txt",
+  "bytes": 3169346,
+  "sha256": "c2f8b1e51131a3a343be8055a167b7df48790cc5aab442e4176b9e042c3b3c5e",
+  "md5": "0ce50b5ce86868be9b17331d03c27a80",
+  "observed_mtime_utc": "2026-10-20T02:15:58+00:00",
+  "original_retrieved_date": null,
+  "matches_previous_inventory": true,
+  "previous_content_status": "recovered_editor_buffer_apparently_truncated",
+  "text": {
+    "rows_including_possible_header": 23611,
+    "field_count_histogram": {
+      "4": 1,
+      "6": 23610
+    },
+    "first_row": [
+      "2RSSE.1b.1",
+      "R-CEL-162582",
+      "https://reactome.org/PathwayBrowser/#/R-CEL-162582",
+      "Signal Transduction",
+      "IEA",
+      "Caenorhabditis elegans"
+    ],
+    "last_row_field_count": 4,
+    "last_row_excerpt": "ENSBTAG00000002763.6\tR-BTA-9772755\thttps://reactome.org/PathwayBrowser/#/R-BTA-9772755\tFormatio",
+    "ends_in_newline": false
+  }
+}

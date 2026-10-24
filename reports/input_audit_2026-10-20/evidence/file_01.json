@@ -1,0 +1,20 @@
+{
+  "relative_path": "data/raw/biogrid/BIOGRID-IDENTIFIERS-5.0.262.tab.zip",
+  "bytes": 271643186,
+  "sha256": "4aed3c836a850883c3dc59b1107dcc9fc4a36dfc73230e4cdb85073c9a6776d0",
+  "md5": "288e13468c4a87cb09f590f735d0dbb5",
+  "observed_mtime_utc": "2026-10-20T02:16:26+00:00",
+  "original_retrieved_date": null,
+  "matches_previous_inventory": true,
+  "previous_content_status": "download_present",
+  "zip": {
+    "bad_crc_member": null,
+    "members": [
+      {
+        "name": "BIOGRID-IDENTIFIERS-5.0.262.tab.txt",
+        "bytes": 2506409923,
+        "crc32": 2167683104
+      }
+    ]
+  }
+}

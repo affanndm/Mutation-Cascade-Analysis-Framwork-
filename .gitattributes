@@ -5,3 +5,10 @@ data/raw/**/*.h5ad filter=lfs diff=lfs merge=lfs -text
 # Preserve the exact bytes of the recovered input tables, including line endings.
 data/raw/identifier_sources/*.tsv -text
 data/raw/reactome/*.txt -text
+
+# Preserve newly acquired archived releases as downloaded. The full membership
+# source is over ordinary Git's file limit and must use Git LFS when published.
+data/raw/identifier_sources/releases/**/*.tsv -text
+data/raw/perturbseq/releases/**/*.csv -text
+data/raw/reactome/releases/**/*.txt -text
+data/raw/reactome/releases/**/Ensembl2Reactome_All_Levels.txt filter=lfs diff=lfs merge=lfs -text

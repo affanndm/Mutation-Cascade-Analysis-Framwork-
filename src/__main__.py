@@ -1,4 +1,7 @@
-"""Reserved package entry point for the future command-line interface.
+"""Run the foundation CLI with ``python -m src``; no scientific work runs here."""
 
-Structure only: implementation is intentionally pending.
-"""
+from .cli import main
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

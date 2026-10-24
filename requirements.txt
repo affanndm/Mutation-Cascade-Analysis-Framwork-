@@ -1,2 +1,5 @@
-# Install the local package. Add scientific dependencies with implementations.
--e .
+# Reproduce the resolved Windows/Python 3.12 input-audit environment, including
+# test and notebook-kernel tools. This is an environment snapshot, not a frozen
+# scientific protocol. The editable install keeps local source edits visible.
+-r requirements-audit-py312.txt
+-e .[dev,notebooks]

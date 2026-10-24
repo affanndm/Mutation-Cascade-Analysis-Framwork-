@@ -1,4 +1,4 @@
 """Reusable MCAF-Trust production package.
 
-Structure only: implementation is intentionally pending.
+The foundation CLI is available. Scientific implementations remain pending.
 """

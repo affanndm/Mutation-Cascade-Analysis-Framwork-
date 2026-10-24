@@ -1,0 +1,17 @@
+{
+  "local_path": "data/raw/reactome/releases/v97/Ensembl2Reactome_All_Levels.txt",
+  "source_url": "https://zenodo.org/api/records/21383214/files/reactome-download-directory.zip/content",
+  "archive_member": "97/Ensembl2Reactome_All_Levels.txt",
+  "retrieved_started_utc": "2026-10-20T04:19:54.035364+00:00",
+  "retrieved_finished_utc": "2026-10-20T04:21:39.157224+00:00",
+  "bytes": 504035190,
+  "sha256": "5af5bdcccc3a58cf8742a5013057cc87dea7ea20eefdc675d82f94b3016e11b3",
+  "md5": "1a040eb71688582d475b62215ae93a4b",
+  "compressed_bytes_retrieved": 52332609,
+  "zip_crc32_expected": "b0d45ea8",
+  "zip_crc32_observed": "b0d45ea8",
+  "member_integrity_checks_passed": true,
+  "full_archive_md5_verified": false,
+  "version": "Reactome v97; Zenodo 21383214",
+  "licence_note": "Reactome data policy: CC0; Zenodo aggregate record: CC BY 4.0; retain both notices"
+}

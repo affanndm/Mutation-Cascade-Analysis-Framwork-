@@ -1,0 +1,241 @@
+{
+  "started_utc": "2026-10-20T04:13:28.398871+00:00",
+  "finished_utc": "2026-10-20T04:15:12.511325+00:00",
+  "root": "D:\\MutationCascadeAnalysisFramework",
+  "figshare_metadata_url": "https://api.figshare.com/v2/articles/20029387/versions/1",
+  "files": [
+    {
+      "relative_path": "data/raw/biogrid/BIOGRID-IDENTIFIERS-5.0.262.tab.zip",
+      "bytes": 271643186,
+      "sha256": "4aed3c836a850883c3dc59b1107dcc9fc4a36dfc73230e4cdb85073c9a6776d0",
+      "md5": "288e13468c4a87cb09f590f735d0dbb5",
+      "observed_mtime_utc": "2026-10-20T02:16:26+00:00",
+      "original_retrieved_date": null,
+      "matches_previous_inventory": true,
+      "previous_content_status": "download_present",
+      "zip": {
+        "bad_crc_member": null,
+        "members": [
+          {
+            "name": "BIOGRID-IDENTIFIERS-5.0.262.tab.txt",
+            "bytes": 2506409923,
+            "crc32": 2167683104
+          }
+        ]
+      }
+    },
+    {
+      "relative_path": "data/raw/biogrid/BIOGRID-MV-Physical-5.0.262.tab3.zip",
+      "bytes": 35126043,
+      "sha256": "7183980a5f492028c7da5815dc83a44ae9f53cb748463297c5f9dc5844484ef1",
+      "md5": "cebc78565058f169b4f15d6a924b556d",
+      "observed_mtime_utc": "2026-10-20T02:16:28+00:00",
+      "original_retrieved_date": null,
+      "matches_previous_inventory": true,
+      "previous_content_status": "download_present",
+      "zip": {
+        "bad_crc_member": null,
+        "members": [
+          {
+            "name": "BIOGRID-MV-Physical-5.0.262.tab3.txt",
+            "bytes": 263360529,
+            "crc32": 1082038560
+          }
+        ]
+      }
+    },
+    {
+      "relative_path": "data/raw/identifier_sources/hgnc_complete_set_2026-10-06.tsv",
+      "bytes": 4035332,
+      "sha256": "01a3289653d5074857ab189978ac0538fc6258071950dd24ba35b80ee9c879d1",
+      "md5": "7752719e154b7b8d2fb304848cfc1351",
+      "observed_mtime_utc": "2026-10-20T02:15:58+00:00",
+      "original_retrieved_date": null,
+      "matches_previous_inventory": true,
+      "previous_content_status": "recovered_active_editor_buffer_apparently_truncated_prior_version_in_0d95fdb",
+      "text": {
+        "rows_including_possible_header": 10054,
+        "field_count_histogram": {
+          "4": 1,
+          "53": 10053
+        },
+        "first_row": [
+          "hgnc_id",
+          "symbol",
+          "name",
+          "locus_group",
+          "locus_type",
+          "status",
+          "location",
+          "alias_symbol",
+          "alias_name",
+          "prev_symbol",
+          "prev_name",
+          "gene_group",
+          "gene_group_id",
+          "date_approved_reserved",
+          "date_symbol_changed",
+          "date_name_changed",
+          "date_modified",
+          "entrez_id",
+          "ensembl_gene_id",
+          "vega_id",
+          "ucsc_id",
+          "ena",
+          "refseq_accession",
+          "ccds_id",
+          "uniprot_ids",
+          "pubmed_id",
+          "mgd_id",
+          "rgd_id",
+          "lsdb",
+          "cosmic",
+          "omim_id",
+          "mirbase",
+          "homeodb",
+          "snornabase",
+          "bioparadigms_slc",
+          "orphanet",
+          "pseudogene.org",
+          "horde_id",
+          "merops",
+          "imgt",
+          "iuphar",
+          "kznf_gene_catalog",
+          "mamit-trnadb",
+          "cd",
+          "lncrnadb",
+          "enzyme_id",
+          "intermediate_filament_db",
+          "rna_central_id",
+          "lncipedia",
+          "gtrnadb",
+          "agr",
+          "mane_select",
+          "gencc"
+        ],
+        "last_row_field_count": 4,
+        "last_row_excerpt": "HGNC:42974\tLINC02906\tlong independently transcribed non-coding RNA 2906\tnon-coding",
+        "ends_in_newline": false
+      }
+    },
+    {
+      "relative_path": "data/raw/perturbseq/K562_essential_raw_bulk_01.h5ad",
+      "bytes": 79766954,
+      "sha256": "80de95e54fcbca0e0537d569b43ec92fde6bd0482801505504baebe3118dcadf",
+      "md5": "8321d5d3ffc99db2a5c71edca4189735",
+      "observed_mtime_utc": "2026-10-20T02:16:30+00:00",
+      "original_retrieved_date": null,
+      "hdf5_signature_matches": true,
+      "matches_previous_inventory": true,
+      "previous_content_status": "download_present",
+      "figshare": {
+        "article_id": 20029387,
+        "version": 1,
+        "file_id": 35773070,
+        "source_url": "https://ndownloader.figshare.com/files/35773070",
+        "expected_bytes": 79766954,
+        "expected_md5": "8321d5d3ffc99db2a5c71edca4189735",
+        "size_matches": true,
+        "md5_matches": true
+      }
+    },
+    {
+      "relative_path": "data/raw/reactome/Ensembl2Reactome_All_Levels.txt",
+      "bytes": 3169346,
+      "sha256": "c2f8b1e51131a3a343be8055a167b7df48790cc5aab442e4176b9e042c3b3c5e",
+      "md5": "0ce50b5ce86868be9b17331d03c27a80",
+      "observed_mtime_utc": "2026-10-20T02:15:58+00:00",
+      "original_retrieved_date": null,
+      "matches_previous_inventory": true,
+      "previous_content_status": "recovered_editor_buffer_apparently_truncated",
+      "text": {
+        "rows_including_possible_header": 23611,
+        "field_count_histogram": {
+          "4": 1,
+          "6": 23610
+        },
+        "first_row": [
+          "2RSSE.1b.1",
+          "R-CEL-162582",
+          "https://reactome.org/PathwayBrowser/#/R-CEL-162582",
+          "Signal Transduction",
+          "IEA",
+          "Caenorhabditis elegans"
+        ],
+        "last_row_field_count": 4,
+        "last_row_excerpt": "ENSBTAG00000002763.6\tR-BTA-9772755\thttps://reactome.org/PathwayBrowser/#/R-BTA-9772755\tFormatio",
+        "ends_in_newline": false
+      }
+    },
+    {
+      "relative_path": "data/raw/reactome/ReactomePathways.txt",
+      "bytes": 1616064,
+      "sha256": "1bfa1e10de592e9bba58b2f8c4ef012137a69555a49a7d973e7282b0947f2c8a",
+      "md5": "9d23bc9b11cf078b9e119384ea66bf3b",
+      "observed_mtime_utc": "2026-10-20T02:15:58+00:00",
+      "original_retrieved_date": null,
+      "matches_previous_inventory": true,
+      "previous_content_status": "recovered_editor_buffer_unverified",
+      "text": {
+        "rows_including_possible_header": 23603,
+        "field_count_histogram": {
+          "3": 23603
+        },
+        "first_row": [
+          "R-BTA-73843",
+          "5-Phosphoribose 1-diphosphate biosynthesis",
+          "Bos taurus"
+        ],
+        "last_row_field_count": 3,
+        "last_row_excerpt": "R-XTR-199992\ttrans-Golgi Network Vesicle Budding\tXenopus tropicalis",
+        "ends_in_newline": false
+      }
+    },
+    {
+      "relative_path": "data/raw/reactome/ReactomePathwaysRelation.txt",
+      "bytes": 657974,
+      "sha256": "590d6c70aec401a9050e3fbf81f867230a9af84c611eddec01eea85a2b84c58e",
+      "md5": "d6ce078c0ea79b67afd500bdcfaf23d2",
+      "observed_mtime_utc": "2026-10-20T02:15:58+00:00",
+      "original_retrieved_date": null,
+      "matches_previous_inventory": true,
+      "previous_content_status": "recovered_editor_buffer_unverified",
+      "text": {
+        "rows_including_possible_header": 23717,
+        "field_count_histogram": {
+          "2": 23717
+        },
+        "first_row": [
+          "R-BTA-109581",
+          "R-BTA-109606"
+        ],
+        "last_row_field_count": 2,
+        "last_row_excerpt": "R-XTR-9975924\tR-XTR-9945556",
+        "ends_in_newline": false
+      }
+    },
+    {
+      "relative_path": "data/raw/perturbseq/K562_essential_raw_singlecell_01.h5ad",
+      "bytes": 10661879995,
+      "sha256": "3e5a63a9e892b21029bb55fca4e12517a49aad7af6c14133ca63d12cf68c6cee",
+      "md5": "4f1122ce1c7f13299a68df6459a266d3",
+      "observed_mtime_utc": "2026-10-20T00:24:10+00:00",
+      "original_retrieved_date": null,
+      "hdf5_signature_matches": true,
+      "matches_previous_inventory": true,
+      "previous_content_status": "local_only_unverified_download_exceeds_github_lfs_per_file_limit",
+      "figshare": {
+        "article_id": 20029387,
+        "version": 1,
+        "file_id": 35773219,
+        "source_url": "https://ndownloader.figshare.com/files/35773219",
+        "expected_bytes": 10661879995,
+        "expected_md5": "4f1122ce1c7f13299a68df6459a266d3",
+        "size_matches": true,
+        "md5_matches": true
+      }
+    }
+  ],
+  "scope": "input integrity and provenance only; no benchmark/model evaluation"
+}

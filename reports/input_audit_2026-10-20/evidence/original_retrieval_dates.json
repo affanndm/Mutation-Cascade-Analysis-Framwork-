@@ -1,0 +1,39 @@
+{
+  "completed_download_evidence": [
+    {
+      "filename": "K562_essential_raw_bulk_01.h5ad",
+      "completed_utc": "2026-10-19T05:39:51.288609+00:00",
+      "completed_toronto": "2026-10-19T01:39:51.288609-04:00",
+      "retrieved_date": "2026-10-19",
+      "evidence": "completed Chrome download record; full received/total bytes; current file independently matches upstream checksum",
+      "source_urls": [
+        "https://ndownloader.figshare.com/files/35773070",
+        "https://s3-eu-west-1.amazonaws.com/pstorage-plus-7003492043/35773070/K562_essential_raw_bulk_01.h5ad"
+      ]
+    },
+    {
+      "filename": "BIOGRID-MV-Physical-5.0.262.tab3.zip",
+      "completed_utc": "2026-10-19T05:40:27.491434+00:00",
+      "completed_toronto": "2026-10-19T01:40:27.491434-04:00",
+      "retrieved_date": "2026-10-19",
+      "evidence": "completed Chrome download record; full received/total bytes; current file independently matches upstream checksum",
+      "source_urls": [
+        "https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-5.0.262/BIOGRID-MV-Physical-5.0.262.tab3.zip"
+      ]
+    },
+    {
+      "filename": "BIOGRID-IDENTIFIERS-5.0.262.tab.zip",
+      "completed_utc": "2026-10-19T05:43:31.921269+00:00",
+      "completed_toronto": "2026-10-19T01:43:31.921269-04:00",
+      "retrieved_date": "2026-10-19",
+      "evidence": "completed Chrome download record; full received/total bytes; current file independently matches upstream checksum",
+      "source_urls": [
+        "https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-5.0.262/BIOGRID-IDENTIFIERS-5.0.262.tab.zip"
+      ]
+    }
+  ],
+  "unresolved_original_retrieval_date": [
+    "K562_essential_raw_singlecell_01.h5ad"
+  ],
+  "method": "read-only temporary SQLite snapshot; quick_check passed; only matching source-download rows retained; temporary copy removed; incomplete attempts not treated as completed downloads"
+}
