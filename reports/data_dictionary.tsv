@@ -1,0 +1,24 @@
+location	actual_field	example	data_type	proposed_meaning	intended_use	verification_status	evidence
+.obs	gem_group	27	int64			unverified	
+.obs	gene	NAF1	category			unverified	
+.obs	gene_id	ENSG00000145414	category			unverified	
+.obs	transcript	P1P2	category			unverified	
+.obs	gene_transcript	5449_NAF1_P1P2_ENSG00000145414	category			unverified	
+.obs	sgID_AB	NAF1_+_164087918.23-P1P2|NAF1_-_164087674.23-P1P2	category			unverified	
+.obs	mitopercent	0.11208253	float32			unverified	
+.obs	UMI_count	11438.0	float32			unverified	
+.obs	z_gemgroup_UMI	0.013046864	float32			unverified	
+.obs	core_scale_factor	0.8132525	float32			unverified	
+.obs	core_adjusted_UMI_count	14064.513	float32			unverified	
+.var	gene_name	LINC01409	category			unverified	
+.var	chr	chr1	category			unverified	
+.var	start	778747	int64			unverified	
+.var	end	810065	int64			unverified	
+.var	class	gene_version10	category			unverified	
+.var	strand	+	category			unverified	
+.var	length	31318	int64			unverified	
+.var	in_matrix	True	bool			unverified	
+.var	mean	0.13759363	float32			unverified	
+.var	std	0.38004807	float32			unverified	
+.var	cv	2.7621052	float32			unverified	
+.var	fano	1.0497328	float32			unverified	
